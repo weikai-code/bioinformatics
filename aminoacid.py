@@ -1,0 +1,77 @@
+#Turn DNA into RNA if necessary
+#Ask if start from ORF or beggining
+AMINOACIDS = {
+    "AUG": "Met",
+    "UUU": "Phe",
+    "UUC": "Phe",
+    "UUA": "Leu",
+    "UUG": "Leu",
+    "UCU": "Ser",
+    "UCC": "Ser",
+    "UCA": "Ser",
+    "UCG": "Ser",
+    "UAU": "Tyr",
+    "UAC": "Tyr",
+    "UGU": "Cys",
+    "UGC": "Cys",
+    "UGG": "Trp",
+    "CUU": "Leu",
+    "CUC": "Leu",
+    "CUA": "Leu",
+    "CUG": "Leu",
+    "CCU": "Pro",
+    "CCC": "Pro",
+    "CCA": "Pro",
+    "CCG": "Pro",
+    "CAU": "His",
+    "CAC": "His",
+    "CAA": "Gin",
+    "CAG": "Gin",
+    "CGU": "Arg",
+    "CGC": "Arg",
+    "CGA": "Arg",
+    "CGG": "Arg",
+    "AUU": "Ile",
+    "AUC": "Ile",
+    "AUA": "Ile",
+    "ACU": "Thr",
+    "ACC": "Thr",
+    "ACA": "Thr",
+    "ACG": "Thr",
+    "AAU": "Asn",
+    "AAC": "Asn",
+    "AAA": "Lys",
+    "AAG": "Lys",
+    "AGU": "Ser",
+    "AGC": "Ser",
+    "AGA": "Arg",
+    "AGG": "Arg",
+    "GUU": "Val",
+    "GUC": "Val",
+    "GUA": "Val",
+    "GUG": "Val",
+    "GCU": "Ala",
+    "GCC": "Ala",
+    "GCA": "Ala",
+    "GCG": "Ala",
+    "GAU": "Asp",
+    "GAC": "Asp",
+    "GAA": "Glu",
+    "GAG": "Glu",
+    "GGU": "Gly",
+    "GGC": "Gly",
+    "GGA": "Gly",
+    "GGG": "Gly",
+    "UAA": "STOP",
+    "UAG": "STOP",
+    "UGA": "STOP"
+}
+
+sequence = input("")
+for i in sequence:
+    if len(bases) != 3:
+        bases += i
+        if len(bases) == 3:
+
+            bases = ""
+            bases += i
